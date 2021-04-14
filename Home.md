@@ -1,4 +1,8 @@
 [logo_sh2021]: https://somhackathon.tecnocampus.cat/wp-content/uploads/sites/6/2021/03/hackathon21-web-logo-1linia.jpg  "Logo SomHackathon 2021"
+[sala_plenaria]: https://somhackathon.meet.coop/b/adm-qaf-m1g-dqb "Sala Plenària"
+[sala_formacions]: https://somhackathon.meet.coop/b/adm-wew-0qj-twz "Formacions"
+[sala_mentories_a]: https://somhackathon.meet.coop/b/adm-cig-6lk-f2t "Mentories A"
+[sala_mentories_b]: https://somhackathon.meet.coop/b/adm-2zm-81r-cmh "Mentories B"
 ![Logo SomHackathon 2021][logo_sh2021]
 # Us donem la benvinguda a la Som Hackathon 2021!
 
@@ -49,10 +53,10 @@ Una plataforma de vídeo conferència basada en [BigBlueButton](https://bigblueb
 
 #### Sales de vídeo conferència
 La majoria de les sales de xat tenen associada una sala de vídeo conferència. Podreu trobar l'enllaç a cada sala al costat del nom de la sala de xat. Aquí les teniu totes:
-* [Sala Plenària](https://somhackathon.meet.coop/b/adm-qaf-m1g-dqb)
-* [Formacions](https://somhackathon.meet.coop/b/adm-wew-0qj-twz)
-* [Mentories A](https://somhackathon.meet.coop/b/adm-cig-6lk-f2t)
-* [Mentories B](https://somhackathon.meet.coop/b/adm-2zm-81r-cmh)
+* [Sala Plenària][sala_plenaria]
+* [Formacions][sala_formacions]
+* [Mentories A][sala_mentories_a]
+* [Mentories B][sala_mentories_b]
 * Sales dels equips: trobareu l'enllaç a la vostra sala al vostre canal de Zulip, al costat del nom del canal a la part superior de la finestra:
 
 ![Link a meet.coop](https://github.com/SomHackathon-2021/Organitzacio/blob/main/imatges/link_meetcoop.png)
@@ -60,9 +64,32 @@ La majoria de les sales de xat tenen associada una sala de vídeo conferència. 
 ### GitHub
 Una plataforma de repositoris de codi [git](https://git-scm.com/). Cada equip tindrà el seu propi espai per treballar i compartir el seu projecte.
 
+***
+
 ## Planificació
+A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. També anirem publicant recordatoris de totes aquestes activitats al canal de xat ***Cartellera***.
+
+### Divendres 16
+|Hora |Durada|Activitat amb participants                                                               |Sala de meet.coop|
+|-----|------|-----------------------------------------------------------------------------------------|-----------------|
+|16:00|02:00 |Acreditació dels equips i proves de meet.coop                                            |                 |
+|20:00|00:50 |Presentació de la SomHackathon 2021                                                      |                 |
+|20:00|      |Benvinguda oficial                                                                       |[sala_plenaria]  |
+|20:10|      |Presentació del repte                                                                    |[sala_plenaria]  |
+|20:15|      |Presentació dimensions socials                                                           |[sala_plenaria]  |
+|20:25|      |Presentació dimensions tecnològiques                                                     |[sala_plenaria]  |
+|20:35|      |Presentació organització                                                                 |[sala_plenaria]  |
+|20:40|      |Consell per abordar la  SomHackathon                                                     |[sala_plenaria]  |
+|20:50|00:20 |Tallers formatius                                                                        |                 |
+|20:50|      |Càpsula-taller 01                                                                        |[sala_formacions]|
+|21:00|      |Càpsula-taller 02                                                                        |[sala_formacions]|
+
+
+***
 
 ## Altres documents d'utilitat
+
+***
 
 ## Contacte
 Si teniu qualsevol dubte o consulta sobre el funcionament de la Som Hackathon els podeu plantejar al canal ***Àgora*** de [Zulip](#zulip-chat), o bé per correu electrònic a coop@femprocomuns.coop.
