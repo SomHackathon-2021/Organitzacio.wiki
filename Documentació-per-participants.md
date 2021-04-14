@@ -29,11 +29,11 @@ Zulip és un sistema de xat molt similar a Slack o RocketChat. La diferència pr
 
 #### Canals
 Com a participant hauries de veure aquests canals (*streams*) a la barra esquerra de la finestra de Zulip:
-* Àgora: conversa i discussió general. Feu servir aquest canal si necessiteu ajuda o teniu qualsevol dubte o consulta.
-* Benvinguda: envieu un missatge nou amb el vostre nom i presenteu-vos a la resta de participants!
-* Cartellera: en aquest canal anirem avisant dels moments clau de la Hackathon perquè ningú es perdi res.
-* E##: és el canal del vostre equip, la vostra zona de treball virtual. El podeu fer servir per discutir i passar-vos informació. Hi aniran entrant els mentors i experts per fer-vos un cop de mà, i qualsevol altre participant hi pot treure el cap per veure com ho porteu.
-* Mentors i Experts: en aquest canal hi ha tots els professionals que us acompanyaran durant la Hackathon. No dubteu a demanar-los ajuda i consell per fer avançar el vostre projecte.
+* **Àgora**: conversa i discussió general. Feu servir aquest canal si necessiteu ajuda o teniu qualsevol dubte o consulta.
+* **Benvinguda**: envieu un missatge nou amb el vostre nom i presenteu-vos a la resta de participants!
+* **Cartellera**: en aquest canal anirem avisant dels moments clau de la Hackathon perquè ningú es perdi res.
+* **E##**: és el canal del vostre equip, la vostra zona de treball virtual. El podeu fer servir per discutir i passar-vos informació. Hi aniran entrant els mentors i experts per fer-vos un cop de mà, i qualsevol altre participant hi pot treure el cap per veure com ho porteu.
+* **Mentors i Experts**: en aquest canal hi ha tots els professionals que us acompanyaran durant la Hackathon. No dubteu a demanar-los ajuda i consell per fer avançar el vostre projecte.
 
 ### Meet.coop
 Una plataforma de vídeo conferència basada en [BigBlueButton](https://bigbluebutton.org/). Es fa servir directament al navegador, preferentment Chrome/Chromium i Firefox (per Linux, Android i Windows) o bé Safari (MacOS i iOS).
