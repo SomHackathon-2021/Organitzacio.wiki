@@ -12,7 +12,7 @@ En aquest espai hi trobareu tota la informació que necessiteu com a participant
 En aquest apartat hi trobareu totes les eines que fan possible una Som Hackathon 100% en línia. És important que dediqueu una estona a familiaritzat-vos amb aquestes eines, us seran de gran ajuda. I totes són de Programari Lliure!
 
 ### Zulip Chat
-Una eina de comunicació síncrona.
+Una eina de xat i missatgeria instantània.
 * Doneu-vos d'alta a https://somhackathon.zulipchat.com/
 * El podeu fer servir directament al navegador o bé instal·lar l'aplicació per escriptori o mòbil des de https://zulip.com/apps
 * [Documentació oficial](https://zulip.readthedocs.io/en/latest/)
@@ -27,7 +27,7 @@ Assegureu-vos de posar-hi:
 * *Imatge de perfil*: Una foto perquè ens puguem veure les cares, encara que sigui virtualment.
 
 #### Micro-manual d'ús de Zulip
-Zulip és un sistema de xat molt similar a Slack o RocketChat. Podeu enviar missatges a un canal, adjuntar-hi imatges, fer servir links i emojis, enviar missatges directes a altres usuaris, etcètera.
+Zulip és un sistema de xat molt similar a Slack o RocketChat. Podeu subscriure-us a diferents canals, enviar missatges a un canal, adjuntar-hi imatges, fer servir links i emojis, enviar missatges directes a altres usuaris, etcètera.
 
 La diferència principal de Zulip respecte altres plataformes és que dins de cada canal (o *stream*) els missatges s'agrupen en temes (*topics*). Quan responeu a un missatge, la vostra resposta està automàticament dins del tema del missatge al que responeu. Quan creeu un missatge nou, sempre li heu de posar un tema. És una idea similar a la de l'Assumpte d'un correu electrònic, els temes ens ajuden a agrupar cada missatge amb les seves respostes.
 
