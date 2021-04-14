@@ -72,18 +72,17 @@ A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. 
 ### Divendres 16
 |Hora |Durada|Activitat amb participants                                                               |Sala de meet.coop|
 |-----|------|-----------------------------------------------------------------------------------------|-----------------|
-|16:00|02:00 |Acreditació dels equips i proves de meet.coop                                            |                 |
-|20:00|00:50 |Presentació de la SomHackathon 2021                                                      |                 |
-|20:00|      |Benvinguda oficial                                                                       |[sala_plenaria]  |
-|20:10|      |Presentació del repte                                                                    |[sala_plenaria]  |
-|20:15|      |Presentació dimensions socials                                                           |[sala_plenaria]  |
-|20:25|      |Presentació dimensions tecnològiques                                                     |[sala_plenaria]  |
-|20:35|      |Presentació organització                                                                 |[sala_plenaria]  |
-|20:40|      |Consell per abordar la  SomHackathon                                                     |[sala_plenaria]  |
-|20:50|00:20 |Tallers formatius                                                                        |                 |
-|20:50|      |Càpsula-taller 01                                                                        |[sala_formacions]|
-|21:00|      |Càpsula-taller 02                                                                        |[sala_formacions]|
-
+|16:00|02:00 |***Acreditació dels equips i proves de meet.coop***                                            |                 |
+|20:00|00:50 |***Presentació de la SomHackathon 2021***                                                      |                 |
+|20:00|      |Benvinguda oficial                                                                       |[Sala Plenària][sala_plenaria]|
+|20:10|      |Presentació del repte                                                                    |[Sala Plenària][sala_plenaria]|
+|20:15|      |Presentació dimensions socials                                                           |[Sala Plenària][sala_plenaria]|
+|20:25|      |Presentació dimensions tecnològiques                                                     |[Sala Plenària][sala_plenaria]|
+|20:35|      |Presentació organització                                                                 |[Sala Plenària][sala_plenaria]|
+|20:40|      |Consell per abordar la  SomHackathon                                                     |[Sala Plenària][sala_plenaria]|
+|20:50|00:20 |***Tallers formatius***                                                                        |                 |
+|20:50|      |Càpsula-taller 01                                                                        |[Formacions][sala_formacions]|
+|21:00|      |Càpsula-taller 02                                                                        |[Formacions][sala_formacions]|
 
 ***
 
