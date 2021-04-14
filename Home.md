@@ -2,6 +2,8 @@
 ![Logo SomHackathon 2021][logo_sh2021]
 # Us donem la benvinguda a la Som Hackathon 2021!
 
+La [Som Hackathon](https://somhackathon.tecnocampus.cat) és un esdeveniment creatiu i formatiu viuràs una experiència emprenedora treballant amb equips multidisciplinaris. Es celebrarà els dies 16, 17 i 18 d'Abril de 2021, de forma 100% en línia. En podeu trobant les bases de participació [aquí](en el que, durant un intens cap de setmana).
+
 En aquest espai hi trobareu tota la informació que necessiteu com a participants, llegiu-la atentament!
 
 * [Eines de comunicació](#eines-de-comunicació-i-treball-remot) que farem servir
