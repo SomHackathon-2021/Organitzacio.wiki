@@ -9,7 +9,7 @@ En aquest espai hi trobareu tota la informació que necessiteu com a participant
 * [Amb qui contactar](#Contacte) si teniu qualsevol problema
 
 ## Eines de comunicació i treball remot
-En aquest apartat hi trobareu totes les eines que fan possible una Som Hackathon 100% en línia. Totes són de Programari Lliure!
+En aquest apartat hi trobareu totes les eines que fan possible una Som Hackathon 100% en línia. És important que dediqueu una estona a familiaritzat-vos amb aquestes eines, us seran de gran ajuda. I totes són de Programari Lliure!
 
 ### Zulip Chat
 Una eina de comunicació síncrona.
@@ -59,6 +59,8 @@ La majoria de les sales de xat tenen associada una sala de vídeo conferència. 
 Una plataforma de repositoris de codi [git](https://git-scm.com/). Cada equip tindrà el seu propi espai per treballar i compartir el seu projecte.
 
 ## Planificació
+
+## Altres documents d'utilitat
 
 ## Contacte
 Si teniu qualsevol dubte o consulta sobre el funcionament de la Som Hackathon els podeu plantejar al canal ***Àgora*** de [Zulip](#zulip-chat), o bé per correu electrònic a coop@femprocomuns.coop.
