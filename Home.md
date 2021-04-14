@@ -4,9 +4,9 @@
 
 En aquest espai hi trobareu tota la informació que necessiteu com a participants, llegiu-la atentament!
 
-* [Eines de comunicació](#Eines-de-comunicacio-i-treball-remot) que farem servir
-* [Planificació de l'esdeveniment](#Planificacio) i fites importants que no us heu de perdre
-* [Amb qui contactar](#Contacte) si teniu qualsevol problema
+* [Eines de comunicació](#eines-de-comunicacio-i-treball-remot) que farem servir
+* [Planificació de l'esdeveniment](#planificacio) i fites importants que no us heu de perdre
+* [Amb qui contactar](#contacte) si teniu qualsevol problema
 
 ## Eines de comunicació i treball remot
 En aquest apartat hi trobareu totes les eines que fan possible una Som Hackathon 100% en línia. És important que dediqueu una estona a familiaritzat-vos amb aquestes eines, us seran de gran ajuda. I totes són de Programari Lliure!
