@@ -45,7 +45,8 @@ La majoria de les sales de xat tenen associada una sala de vídeo conferència. 
 * [Formacions](https://somhackathon.meet.coop/b/adm-wew-0qj-twz)
 * [Mentories A](https://somhackathon.meet.coop/b/adm-cig-6lk-f2t)
 * [Mentories B](https://somhackathon.meet.coop/b/adm-2zm-81r-cmh)
-* Sales dels equips: trobareu l'enllaç a la vostra sala al vostre canal de Zulip, al costat del nom del canal:
+* Sales dels equips: trobareu l'enllaç a la vostra sala al vostre canal de Zulip, al costat del nom del canal a la part superior de la finestra:
+
 ![Link a meet.coop](https://github.com/SomHackathon-2021/Organitzacio/blob/main/imatges/link_meetcoop.png)
 
 ### GitHub
