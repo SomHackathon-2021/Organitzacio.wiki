@@ -4,8 +4,8 @@
 
 En aquest espai hi trobareu tota la informació que necessiteu com a participants, llegiu-la atentament!
 
-* [Eines de comunicació](#eines-de-comunicacio-i-treball-remot) que farem servir
-* [Planificació de l'esdeveniment](#planificacio) i fites importants que no us heu de perdre
+* [Eines de comunicació](#eines-de-comunicació-i-treball-remot) que farem servir
+* [Planificació de l'esdeveniment](#planificació) i fites importants que no us heu de perdre
 * [Amb qui contactar](#contacte) si teniu qualsevol problema
 
 ## Eines de comunicació i treball remot
