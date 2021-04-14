@@ -4,10 +4,59 @@
 
 En aquest espai hi trobareu tota la informació que necessiteu com a participants, llegiu-la atentament!
 
-* [Eines de comunicació](https://github.com/SomHackathon-2021/Organitzacio/wiki/Eines) que farem servir
-* [Planificació de l'esdeveniment](https://github.com/SomHackathon-2021/Organitzacio/wiki/Planificacio) i fites importants que no us heu de perdre
-* [Amb qui contactar](https://github.com/SomHackathon-2021/Organitzacio/wiki/Contacte) si teniu qualsevol problema
+* [Eines de comunicació](#Eines) que farem servir
+* [Planificació de l'esdeveniment](#Planificacio) i fites importants que no us heu de perdre
+* [Amb qui contactar](#Contacte) si teniu qualsevol problema
 
+## Eines de comunicació i treball remot
+En aquest apartat hi trobareu totes les eines que fan possible una Som Hackathon 100% en línia. Totes són de Programari Lliure!
+
+### Zulip Chat
+Una eina de comunicació síncrona.
+* Doneu-vos d'alta a https://somhackathon.zulipchat.com/
+* El podeu fer servir directament al navegador o bé instal·lar l'aplicació per escriptori o mòbil des de https://zulip.com/apps
+* [Documentació oficial](https://zulip.readthedocs.io/en/latest/)
+
+#### El vostre perfil d'usuari
+Un cop hagueu entrat al vostre compte, aneu al menú `Opcions --> Configuració` (el botó de dalt a la dreta).
+
+![Menú opcions](https://github.com/SomHackathon-2021/Organitzacio/blob/main/imatges/opcions01.png)
+
+Assegureu-vos de posar-hi:
+* *Nom Complet*: el vostre nom i cognoms, i el número d'equip entre parèntesis. Per exemple: `David Jacovkis Halperin (E05)`
+* *Imatge de perfil*: Una foto perquè ens puguem veure les cares, encara que sigui virtualment.
+
+#### Micro-manual d'ús de Zulip
+Zulip és un sistema de xat molt similar a Slack o RocketChat. Podeu enviar missatges a un canal, adjuntar-hi imatges, fer servir links i emojis, enviar missatges directes a altres usuaris, etcètera.
+
+La diferència principal de Zulip respecte altres plataformes és que dins de cada canal (o *stream*) els missatges s'agrupen en temes (*topics*). Quan responeu a un missatge, la vostra resposta està automàticament dins del tema del missatge al que responeu. Quan creeu un missatge nou, sempre li heu de posar un tema. És una idea similar a la de l'Assumpte d'un correu electrònic, els temes ens ajuden a agrupar cada missatge amb les seves respostes.
+
+A la columna de l'esquerra hi veureu una llista dels canals als que esteu subscrits. Si feu clic a sobre del nom d'un canal es desplegarà la llista dels temes més recents. Si feu clic a sobre d'un tema, veureu només els missatges d'aquest tema.
+
+#### Canals de xat
+Com a participant hauries de veure aquests canals (*streams*) a la barra esquerra de la finestra de Zulip:
+* **Àgora**: conversa i discussió general. Feu servir aquest canal si necessiteu ajuda o teniu qualsevol dubte o consulta.
+* **Benvinguda**: envieu un missatge nou amb el vostre nom i presenteu-vos a la resta de participants!
+* **Cartellera**: en aquest canal anirem avisant dels moments clau de la Hackathon perquè ningú es perdi res.
+* **E##**: és el canal del vostre equip, la vostra zona de treball virtual. El podeu fer servir per discutir i passar-vos informació. Hi aniran entrant els mentors i experts per fer-vos un cop de mà, i qualsevol altre participant hi pot treure el cap per veure com ho porteu.
+* **Mentors i Experts**: en aquest canal hi ha tots els professionals que us acompanyaran durant la Hackathon. No dubteu a demanar-los ajuda i consell per fer avançar el vostre projecte.
+
+### Meet.coop
+Una plataforma de vídeo conferència basada en [BigBlueButton](https://bigbluebutton.org/). Es fa servir directament al navegador, preferentment Chrome/Chromium i Firefox (per Linux, Android i Windows) o bé Safari (MacOS i iOS).
+* [Documentació oficial](https://docs.bigbluebutton.org/2.2/getting-help.html#help-using-bigbluebutton)
+
+#### Sales de vídeo conferència
+La majoria de les sales de xat tenen associada una sala de vídeo conferència. Podreu trobar l'enllaç a cada sala al costat del nom de la sala de xat. Aquí les teniu totes:
+* [Sala Plenària](https://somhackathon.meet.coop/b/adm-qaf-m1g-dqb)
+* [Formacions](https://somhackathon.meet.coop/b/adm-wew-0qj-twz)
+* [Mentories A](https://somhackathon.meet.coop/b/adm-cig-6lk-f2t)
+* [Mentories B](https://somhackathon.meet.coop/b/adm-2zm-81r-cmh)
+* Sales dels equips: trobareu l'enllaç a la vostra sala al vostre canal de Zulip, al costat del nom del canal a la part superior de la finestra:
+
+![Link a meet.coop](https://github.com/SomHackathon-2021/Organitzacio/blob/main/imatges/link_meetcoop.png)
+
+### GitHub
+Una plataforma de repositoris de codi [git](https://git-scm.com/). Cada equip tindrà el seu propi espai per treballar i compartir el seu projecte.
 ## <a id="Planificacio"></a>Planificació
 
 ## Contacte
