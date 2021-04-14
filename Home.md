@@ -4,7 +4,7 @@
 
 En aquest espai hi trobareu tota la informació que necessiteu com a participants, llegiu-la atentament!
 
-* [Eines de comunicació](#Eines) que farem servir
+* [Eines de comunicació](#Eines-de-comunicacio-i-treball-remot) que farem servir
 * [Planificació de l'esdeveniment](#Planificacio) i fites importants que no us heu de perdre
 * [Amb qui contactar](#Contacte) si teniu qualsevol problema
 
@@ -57,7 +57,8 @@ La majoria de les sales de xat tenen associada una sala de vídeo conferència. 
 
 ### GitHub
 Una plataforma de repositoris de codi [git](https://git-scm.com/). Cada equip tindrà el seu propi espai per treballar i compartir el seu projecte.
-## <a id="Planificacio"></a>Planificació
+
+## Planificació
 
 ## Contacte
 Si teniu qualsevol dubte o consulta sobre el funcionament de la Som Hackathon els podeu plantejar al canal ***Àgora*** de [Zulip](#zulip-chat), o bé per correu electrònic a coop@femprocomuns.coop.
