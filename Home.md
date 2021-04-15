@@ -125,10 +125,10 @@ A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. 
 |13:15|      |Mecanismes per accelerar el projecte tecnològic        |Adrià Manzano – Adevinta            |[Sala Formacions][sala_formacions]|
 |     |      |                                                       |                                    |                              |
 |14:00|      |***Lliurament de premis***                             |                                    |[Sala Plenària][sala_plenaria]|
-|     |      |Presentació del premi de secundària                    |                                    |[Sala Plenària][sala_plenaria]|
-|     |      |1r premi de secundària                                 |                                    |[Sala Plenària][sala_plenaria]|
-|     |      |Presentació del premi universitari                     |                                    |[Sala Plenària][sala_plenaria]|
-|     |      |1r premi universitari                                  |                                    |[Sala Plenària][sala_plenaria]|
+|     |      |Presentació del premi de secundària                    |Sergi Morales – Regidor de l’Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
+|     |      |1r premi de secundària                                 |Sergi Morales – Regidor de l’Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
+|     |      |Presentació del premi universitari                     |David Bote – Alcalde de Mataró      |[Sala Plenària][sala_plenaria]|
+|     |      |1r premi universitari                                  |David Bote – Alcalde de Mataró      |[Sala Plenària][sala_plenaria]|
 |     |      |                                                       |                                    |                              |
 |14:15|      |***Cloenda***                                          |                                    |[Sala Plenària][sala_plenaria]|
 
