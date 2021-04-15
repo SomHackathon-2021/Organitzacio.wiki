@@ -73,19 +73,65 @@ Una plataforma de repositoris de codi [git](https://git-scm.com/). Cada equip ti
 A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. També anirem publicant recordatoris de totes aquestes activitats al canal de xat ***Cartellera***.
 
 ### Divendres 16
-|Hora |Durada|Activitat amb participants                                                               |Sala de meet.coop|
-|-----|------|-----------------------------------------------------------------------------------------|-----------------|
-|16:00|02:00 |***Acreditació dels equips i proves de meet.coop***                                            |                 |
-|20:00|00:50 |***Presentació de la SomHackathon 2021***                                                      |                 |
-|20:00|      |Benvinguda oficial                                                                       |[Sala Plenària][sala_plenaria]|
-|20:10|      |Presentació del repte                                                                    |[Sala Plenària][sala_plenaria]|
-|20:15|      |Presentació dimensions socials                                                           |[Sala Plenària][sala_plenaria]|
-|20:25|      |Presentació dimensions tecnològiques                                                     |[Sala Plenària][sala_plenaria]|
-|20:35|      |Presentació organització                                                                 |[Sala Plenària][sala_plenaria]|
-|20:40|      |Consell per abordar la  SomHackathon                                                     |[Sala Plenària][sala_plenaria]|
-|20:50|00:20 |***Tallers formatius***                                                                        |                 |
-|20:50|      |Càpsula-taller 01                                                                        |[Formacions][sala_formacions]|
-|21:00|      |Càpsula-taller 02                                                                        |[Formacions][sala_formacions]|
+|Hora |Durada|Activitat                                              |Presenta                            |Sala meet.coop / Zulip        |
+|-----|------|-------------------------------------------------------|------------------------------------|------------------------------|
+|16:00|01:00 |***Acreditació d’equips i proves d’eines***            |                                    |Canal Àgora (Zulip)           |
+|20:00|00:45 |***Presentació de la Som Hackathon 2021***             |                                    |[Sala Plenària][sala_plenaria]|
+|20:00|      |Benvinguda oficial                                     |Sergi Morales – Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
+|20:10|      |Presentació del repte                                  |Sergi Morales – Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
+|20:15|      |Presentació de les dimensions socials                  |Arnau Vilardell – Som Mobilitat     |[Sala Plenària][sala_plenaria]|
+|20:25|      |Presentació de les dimensions tecnològiques            |Alfons Palacios – Tecnocampus       |[Sala Plenària][sala_plenaria]|
+|20:35|      |Presentació de l’organització i consells a participants|David Gómez – femProcomuns          |[Sala Plenària][sala_plenaria]|
+|     |      |                                                       |                                    |                              |
+|20:50|      |***Presentació de les càpsules***                      |                                    |[Sala Plenària][sala_plenaria]|
+|20:55|      |Consum Conscient                                       |Laura Huguet – Opcions              |[Sala Plenària][sala_plenaria]|
+|21:10|      |Desenvolupar amb tecnologies lliures                   |David Jacovkis – femProcomuns       |[Sala Plenària][sala_plenaria]|
+|21:20|      |Bicimissatgeria i Ciclo-logística                      |Kiko Montoro – Coop de Pedal        |[Sala Plenària][sala_plenaria]|
+
+### Dissabte 17
+|Hora |Durada|Activitat                                              |Presenta                            |Sala meet.coop / Zulip        |
+|-----|------|-------------------------------------------------------|------------------------------------|------------------------------|
+|10:00|      |***Trobada amb mentors***                              |                                    |[Sala Mentories A][sala_mentories_a], [Sala Mentories B][sala_mentories_b]|
+|     |      |                                                       |                                    |                              |
+|11:45|01:00 |***Càpsules formatives***                              |                                    |[Sala Formacions][sala_formacions]|
+|11:50|      |Ús de Git                                              |Josep Roure – Tecnocampus           |[Sala Formacions][sala_formacions]|
+|12:10|      |LaZona                                                 |Mireia Bosch – Opcions              |[Sala Formacions][sala_formacions]|
+|12:15|      |Tecnologia col·laborativa                              |Som Mobilitat                       |[Sala Formacions][sala_formacions]|
+|12:20|      |Compra col·lectiva de plaques solars                   |Som Energia                         |[Sala Formacions][sala_formacions]|
+|12:30|      |Supermercat la Feixa. Transformem el consum            |Sílvia Bofill – La Feixa            |[Sala Formacions][sala_formacions]|
+|     |      |                                                       |                                    |                              |
+|15:00|      |Revisió mentors                                        |                                    |Sales dels equips             |
+|     |      |                                                       |                                    |                              |
+|17:00|01:00 |***Presentació càpsules***                             |                                    |                              |
+|17:05|      |Eines per fer mockups per app i web                    |Tecnocampus                         |[Sala Formacions][sala_formacions]|
+|17:15|      |Katuma, compra directa als productors                  |Eugeni Chafer – Katuma/Coopdevs     |[Sala Formacions][sala_formacions]|
+|17:25|      |Impuls de grups locals – Ús concient del mòbil         |Som Connexió                        |[Sala Formacions][sala_formacions]|
+|17:35|      |Espai agrari de Mataró                                 |Laia de Balanzó – Cinc Sènies       |[Sala Formacions][sala_formacions]|
+|17:45|      |El discurs de l’ascensor per a projectes amb valor social|Mònica Garriga – femProcomuns       |[Sala Formacions][sala_formacions]|
+|     |      |                                                       |                                    |                              |
+|19:30|      |***Trobada amb mentors***                              |                                    |[Sala Mentories A][sala_mentories_a], [Sala Mentories B][sala_mentories_b]|
+
+
+### Diumenge 18
+|Hora |Durada|Activitat                                              |Presenta                            |Sala meet.coop / Zulip        |
+|-----|------|-------------------------------------------------------|------------------------------------|------------------------------|
+|09:30|01:00 |***Ronda de mentoria tecnològica***                    |                                    |                              |
+|     |      |                                                       |                                    |                              |
+|12:00|01:00 |***Presentacions dels projectes***                     |Equips                              |[Sala Plenària][sala_plenaria]|
+|     |      |                                                       |                                    |                              |
+|13:00|      |***Presentació càpsules***                             |                                    |[Sala Formacions][sala_formacions]|
+|13:05|      |Recursos d’emprenedoria Social                         |Maria Ramos – Ajuntament de Mataró  |[Sala Formacions][sala_formacions]|
+|13:10|      |Recursos de TecnoCampus per seguir formant-te (orientat a Cicles)|Alfons Palacios – Tecnocampus       |[Sala Formacions][sala_formacions]|
+|13:15|      |Mecanismes per accelerar el projecte tecnològic        |Adrià Manzano – Adevinta            |[Sala Formacions][sala_formacions]|
+|     |      |                                                       |                                    |                              |
+|14:00|      |***Lliurament de premis***                             |                                    |[Sala Plenària][sala_plenaria]|
+|     |      |Presentació del premi de secundària                    |                                    |[Sala Plenària][sala_plenaria]|
+|     |      |1r premi de secundària                                 |                                    |[Sala Plenària][sala_plenaria]|
+|     |      |Presentació del premi universitari                     |                                    |[Sala Plenària][sala_plenaria]|
+|     |      |1r premi universitari                                  |                                    |[Sala Plenària][sala_plenaria]|
+|     |      |                                                       |                                    |                              |
+|14:15|      |***Cloenda***                                          |                                    |[Sala Plenària][sala_plenaria]|
+
 
 ***
 
