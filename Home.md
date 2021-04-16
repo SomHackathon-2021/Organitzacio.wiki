@@ -12,7 +12,7 @@ En aquest espai hi trobareu tota la informació que necessiteu com a participant
 
 * [Eines de comunicació](#eines-de-comunicació-i-treball-remot) que farem servir
 * [Planificació de l'esdeveniment](#planificació) i fites importants que no us heu de perdre
-* [Criteris de valoració] (#criteris-de-valoració) a tenir en compte
+* [Criteris de valoració](#criteris-de-valoració) a tenir en compte
 * [Altres documents](#altres-documents-dutilitat) d'utilitat
 * [Amb qui contactar](#contacte) si teniu qualsevol problema
 
