@@ -70,7 +70,7 @@ El GitHub és una plataforma de compartició de repositoris [git](https://git-sc
 
 El Git és un sistema de control de versions que facilita que un equip de persones treballin sobre el mateix codi (o altre tipus de document). Segurament, en aquest moment, és el sistema de control de versions que més s’usa a les empreses de software.
 
-Si és el primer cop que useu el git esteu convidats a la **càpsula** que farem el dissabte dia 17 a les 11:50!!!
+Si és el primer cop que useu el git esteu convidats a la **càpsula** que farem el dissabte dia 17 a les 11:50!!! (usarem un repositori on podeu trobar un parell d'adreces interessants https://github.com/SomHackathon-2021/CapsulaGit
 
 Com a equip participant haureu de tenir tot el que construïu durant el cap de setmana penjat a un repositori públic al GitHub. Per tant el primer que heu de fer és crear-vos un repositori tal i com us expliquem a continuació (i no d'una altra forma). Per seguir les passes indicades no cal que sapigueu res sobre git o gitHub.
 
