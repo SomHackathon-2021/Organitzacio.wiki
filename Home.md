@@ -137,7 +137,8 @@ A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. 
 |13:00|      |***Presentació càpsules***                             |                                    |[Sala Formacions][sala_formacions]|
 |13:05|      |Recursos d’emprenedoria Social                         |Maria Ramos – Ajuntament de Mataró  |[Sala Formacions][sala_formacions]|
 |13:10|      |Recursos de TecnoCampus per seguir formant-te (orientat a Cicles)|Alfons Palacios – Tecnocampus       |[Sala Formacions][sala_formacions]|
-|13:15|      |Mecanismes per accelerar el projecte tecnològic        |Adrià Manzano – Adevinta            |[Sala Formacions][sala_formacions]|
+|13:15|      |Mecanismes per accelerar el projecte tecnològic        |Adrià Manzano – Adevinta            |[Sala Formacions]
+|13:20| Per què triar Open Source per desenvolupar la teva carrera professional|Dani Quílez - SomMobilitat|[sala_formacions]
 |     |      |                                                       |                                    |                              |
 |14:00|      |***Lliurament de premis***                             |                                    |[Sala Plenària][sala_plenaria]|
 |     |      |Presentació del premi de secundària                    |Sergi Morales – Regidor de l’Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
