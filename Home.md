@@ -111,17 +111,17 @@ A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. 
 |11:45|01:00 |***Càpsules formatives***                              |                                    |[Sala Formacions][sala_formacions]|
 |11:50|      |Ús de Git                                              |Josep Roure – Tecnocampus           |[Sala Formacions][sala_formacions]|
 |12:10|      |LaZona                                                 |Mireia Bosch – Opcions              |[Sala Formacions][sala_formacions]|
-|12:15|      |Tecnologia col·laborativa                              |Som Mobilitat                       |[Sala Formacions][sala_formacions]|
-|12:20|      |Compra col·lectiva de plaques solars                   |Som Energia                         |[Sala Formacions][sala_formacions]|
-|12:30|      |Supermercat la Feixa. Transformem el consum            |Sílvia Bofill – La Feixa            |[Sala Formacions][sala_formacions]|
+|12:15|      |Tecnologia col·laborativa                              |Arnau Vilardell-Som Mobilitat                       |[Sala Formacions][sala_formacions]|
+|12:20|      |Compra col·lectiva de plaques solars                   |Manel Sastre-Som Energia                         |[Sala Formacions][sala_formacions]|
+|12:30|      |Espai agrari de Mataró             |Laia de Balanzó – Cinc Sènies            |[Sala Formacions][sala_formacions]|
 |     |      |                                                       |                                    |                              |
 |15:00|      |Revisió mentors                                        |                                    |Sales dels equips             |
 |     |      |                                                       |                                    |                              |
 |17:00|01:00 |***Presentació càpsules***                             |                                    |                              |
 |17:05|      |Eines per fer mockups per app i web                    |Tecnocampus                         |[Sala Formacions][sala_formacions]|
 |17:15|      |Katuma, compra directa als productors                  |Eugeni Chafer – Katuma/Coopdevs     |[Sala Formacions][sala_formacions]|
-|17:25|      |Impuls de grups locals – Ús concient del mòbil         |Som Connexió                        |[Sala Formacions][sala_formacions]|
-|17:35|      |Espai agrari de Mataró                                 |Laia de Balanzó – Cinc Sènies       |[Sala Formacions][sala_formacions]|
+|17:25|      |Impuls de grups locals – Ús concient del mòbil         |Victor Luna-Som Connexió                        |[Sala Formacions][sala_formacions]|
+|17:35|      |Supermercat la Feixa. Transformem el consum                               |Sílvia Bofill – La Feixa       |[Sala Formacions][sala_formacions]|
 |17:45|      |El discurs de l’ascensor per a projectes amb valor social|Mònica Garriga – femProcomuns       |[Sala Formacions][sala_formacions]|
 |     |      |                                                       |                                    |                              |
 |19:30|      |***Trobada amb mentors***                              |                                    |[Sala Mentories A][sala_mentories_a], [Sala Mentories B][sala_mentories_b]|
