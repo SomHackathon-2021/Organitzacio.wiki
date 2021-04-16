@@ -154,7 +154,7 @@ Els criteris de valoració responen al repte, objectius i àmbits de la SomHacka
     7. Consum conscient 
     8. Consum col·laboratiu i cooperatiu
 
-El Jurat per otorgar els premis de la SomHackathon valorarà el següent:
+El **Jurat**, per otorgar els premis de la SomHackathon, valorarà el següent:
 * ORIGINALITAT DE LA PROPOSTA (innovació,capacitat transformadora i impacte social)
     * El projecte aporta una millora en un o més dels vuit àmbits?
     * És un projecte original ?
