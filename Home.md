@@ -77,8 +77,8 @@ A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. 
 |-----|------|-------------------------------------------------------|------------------------------------|------------------------------|
 |16:00|01:00 |***Acreditació d’equips i proves d’eines***            |                                    |Canal Àgora (Zulip)           |
 |20:00|00:45 |***Presentació de la Som Hackathon 2021***             |                                    |[Sala Plenària][sala_plenaria]|
-|20:00|      |Benvinguda oficial                                     |Sergi Morales – Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
-|20:10|      |Presentació del repte                                  |Sergi Morales – Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
+|20:00|      |Benvinguda oficial                                     |Sergi Morales – Regidor de l'Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
+|20:10|      |Presentació del repte                                  |Sergi Morales – Regidor de l'Ajuntament de Mataró|[Sala Plenària][sala_plenaria]|
 |20:15|      |Presentació de les dimensions socials                  |Arnau Vilardell – Som Mobilitat     |[Sala Plenària][sala_plenaria]|
 |20:25|      |Presentació de les dimensions tecnològiques            |Alfons Palacios – Tecnocampus       |[Sala Plenària][sala_plenaria]|
 |20:35|      |Presentació de l’organització i consells a participants|David Gómez – femProcomuns          |[Sala Plenària][sala_plenaria]|
