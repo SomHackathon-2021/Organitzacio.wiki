@@ -12,6 +12,7 @@ En aquest espai hi trobareu tota la informació que necessiteu com a participant
 
 * [Eines de comunicació](#eines-de-comunicació-i-treball-remot) que farem servir
 * [Planificació de l'esdeveniment](#planificació) i fites importants que no us heu de perdre
+* [Criteris de valoració] (#criteris-de-valoració)
 * [Altres documents](#altres-documents-dutilitat) d'utilitat
 * [Amb qui contactar](#contacte) si teniu qualsevol problema
 
@@ -131,6 +132,50 @@ A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. 
 |     |      |1r premi universitari                                  |David Bote – Alcalde de Mataró      |[Sala Plenària][sala_plenaria]|
 |     |      |                                                       |                                    |                              |
 |14:15|      |***Cloenda***                                          |                                    |[Sala Plenària][sala_plenaria]|
+
+***
+
+## Criteris de valoració
+Els criteris de valoració responen al repte, objectius i àmbits de la SomHackathon
+* El repte: Construir solucions tecnològiques per al consum local i responsable.
+* Objectius:
+    * Afavorir la recuperació econòmica de Mataró
+    * Transformar l’actual model de consum
+    * Incrementar el seu valor social
+    * Reduir el seu impacte mediambiental en un context d’emergència climàtica
+
+* Àmbits:
+    1. Digitalització del comerç local
+    2. Resignificació del producte de proximitat
+    3. Reducció de l’impacte de la distribució de mercaderies
+    4. Sobirania alimentària
+    5. Transició cap a la circularitat
+    6. Reducció del malbaratament alimentari
+    7. Consum conscient 
+    8. Consum col·laboratiu i cooperatiu
+
+El Jurat per otorgar els premis de la SomHackathon valorarà el següent:
+* ORIGINALITAT DE LA PROPOSTA (innovació,capacitat transformadora i impacte social)
+    * El projecte aporta una millora en un o més dels vuit àmbits?
+    * És un projecte original ?
+    * Té un impacte positiu en la recuperació econòmica, la transformació cap a un nou model de consum local i responsable?
+    * Fomenta la participació ciutadana i millora la qualitat de vida? Té la dimensió cooperativa i democràtica?
+    * És un projecte aterrat a la realitat mataronina ?
+* TECNOLOGIA: Complexitat i qualitat tècnica del prototip
+    * Disposen d'un prototip? És operatiu?
+    * Quin grau de complexitat tècnica té el projecte ? 
+    * Quin grau de desenvolupament tècnics han assolit ?
+    * És un projecte viable tecnològicament ?
+* OBERT I LLIURE: Ús d'eines i dades obertes i lliures
+    * És un projecte replicable en d'altres minicipis ? És un projecte escalable ?
+    * Utilitzen i/o desenvolupen programari amb llicències lliures? No depèn de programari privatiu? Fan servir formats oberts?
+    * Utilitzen dades obertes reals ? Generen dades obertes?
+    * És viable econòmicament? Quin model de negoci hi ha darrera?  Quin estudi de costos?
+* COL·LABORATIU I SOCIAL: Incorporació de la dimensió social i solidària a la proposta
+    * Incrementa el valor social del comerç? És un projecte col·lectiu (treball en equip, socis usuaris, intercooperació) ?
+    * Pot ser d'utilitat per a entitats del territori ?
+    * Fomenta els espais de col·laboració i cooperació en el consum?
+    * Té un impacte positiu en el comerç local?
 
 
 ***
