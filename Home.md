@@ -205,16 +205,27 @@ El **Jurat**, per otorgar els premis de la SomHackathon, valorarà el següent:
     * Vídeo consum de proximitat i cooperatiu: https://www.youtube.com/watch?v=QjytrIjTbWE&t=35s
     * Taula rodona sobre c.onsum responsable: https://www.youtube.com/watch?v=RbuJIoYy_ZY
 
-* Iniciatives a Mataró
+* Iniciatives a Mataró i al Maresme
     * Collits a Casa: https://www.mataro.cat/web/portal/ca/sites/collits_a_casa/index.html
     * Capgros.aprop: https://capgros.aprop.online/ca/
     * La Feixa, supermercat cooperatiu https://lafeixa.cat/
+    * Grup Tercer Món: https://www.gruptercermon.org/
+    * EcoMaresme: http://ecomaresme.cat/
+    * El Bròquil: https://www.elbroquil.cat/
+    * La Klosca: https://laklosca.cat/es/
+    * Coop de Pedal: http://coopmaresme.cat/coop-de-pedal/
+    * Associació Agrària Cinc Sènies-Mata-Valldeix: https://espaiagrarimataro.cat/
+    * Restaurant La Sal: https://www.lasaldelvarador.com/
+    * Le Pain Tranquille: http://lepaintranquille.org/
+    * Mas Branca: http://masbranca.cat/
 
 * D'altres
     * Pam a Pam https://pamapam.org/ca/
     * Abastiment agroecològic Arran de Terra https://arrandeterra.org/abastiment/  
     * La Zona (Opcions), mercat social de l'economia solidària https://opcions.coop/uneixte-lazona/
     * ClicCat (Associacions de comerciants de Catalunya) https://www.cliccat.cat
+    * Rezero, cap a la societat residu zero https://rezero.cat/
+    * eReuse, reciclatge de dispositius electrònics https://www.ereuse.org/
 
 * Per escollir llicències
     * Entendre això de les llicències lliures (material UOC) http://multimedia.uoc.edu/blogs/ilv/llicencies 
