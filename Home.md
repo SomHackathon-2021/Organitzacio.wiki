@@ -206,7 +206,12 @@ El **Jurat**, per otorgar els premis de la SomHackathon, valorarà el següent:
 * [Bicimissatgeria i Ciclo-logística]() (Presentació) -- Kiko Montoro, Coop de Pedal
 
 ### Dissabte 17
-* [Càpsules Dissabte matí]() (Vídeo)
+* [Càpsules Dissabte matí](https://somhackathon.meet.coop/playback/presentation/2.0/playback.html?meetingId=8b3f9e5e6a518777f94d039862ec59bb937f6193-1618652324369) (Vídeo)
+* [Càpsules Dissabte tarda]() (Vídeo)
+* [Eines de mockup](https://oficina.commonscloud.coop/s/Pcykn6fda9YArgM) -- Alfons Palacios, Tecnocampus
+* [Impuls de GRUP LOCALS – Ús conscient del mòbil](https://github.com/SomHackathon-2021/Organitzacio/wiki) -- Víctor Luna, Som Connexió
+* [Supermercat La Feixa, transformem el consum](https://oficina.commonscloud.coop/s/AfopW844GdjLSej) -- Sílvia Bofill, La Feixa
+* [El discurs de l’ascensor per a projectes amb valor social](https://oficina.commonscloud.coop/s/xzMHHMcjFpPMJCS) -- Mònica Garriga, femProcomuns
 
 
 ***
