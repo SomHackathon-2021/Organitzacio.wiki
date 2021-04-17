@@ -13,6 +13,7 @@ En aquest espai hi trobareu tota la informació que necessiteu com a participant
 * [Eines de comunicació](#eines-de-comunicació-i-treball-remot) que farem servir
 * [Planificació de l'esdeveniment](#planificació) i fites importants que no us heu de perdre
 * [Criteris de valoració](#criteris-de-valoració) a tenir en compte
+* [Càpsules](#presentacions-i-càpsules)
 * [Altres documents](#altres-documents-dutilitat) d'utilitat
 * [Amb qui contactar](#contacte) si teniu qualsevol problema
 
@@ -191,6 +192,21 @@ El **Jurat**, per otorgar els premis de la SomHackathon, valorarà el següent:
     * Pot ser d'utilitat per a entitats del territori ?
     * Fomenta els espais de col·laboració i cooperació en el consum?
     * Té un impacte positiu en el comerç local?
+
+
+***
+
+## Presentacions i càpsules
+
+### Divendres 16
+* [Inauguració de la SomHackathon 2021](https://somhackathon.meet.coop/playback/presentation/2.0/playback.html?meetingId=ab60fbe4a9869fe64b615d4532a3b2b690d7edb8-1618585228881) (Vídeo)
+* [Acte Inaugural](https://oficina.commonscloud.coop/s/eBoYMDDAHZG5kEQ) (Presentació)
+* [Consum Conscient](https://oficina.commonscloud.coop/s/xzXFp3NeHp5CBEc) (Presentació) -- Laura Huguet, Opcions
+* [Desenvolupar amb tecnologies lliures](https://oficina.commonscloud.coop/s/eBoYMDDAHZG5kEQ) (Presentació) -- David Jacovkis, femProcomuns
+* [Bicimissatgeria i Ciclo-logística]() (Presentació) -- Kiko Montoro, Coop de Pedal
+
+### Dissabte 17
+* [Càpsules Dissabte matí]() (Vídeo)
 
 
 ***
