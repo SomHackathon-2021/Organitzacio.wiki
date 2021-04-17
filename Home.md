@@ -152,7 +152,7 @@ A continuació teniu l'horari d'activitats previst pels tres dies de Hackathon. 
 
 ## Criteris de valoració
 Els criteris de valoració responen al repte, objectius i àmbits de la SomHackathon
-* El repte: Construir solucions tecnològiques per al consum local i responsable. [Més sobre el repte](https://oficina.commonscloud.coop/s/dEbAbnobWALyN76)
+* El repte: Construir solucions tecnològiques per al consum local i responsable. [Més sobre el repte](https://oficina.commonscloud.coop/s/r25R2A28EQLQdLF#pdfviewer)
 * Objectius:
     * Afavorir la recuperació econòmica de Mataró
     * Transformar l’actual model de consum
@@ -197,7 +197,7 @@ El **Jurat**, per otorgar els premis de la SomHackathon, valorarà el següent:
 
 ## Altres documents d'utilitat
 
-* Ampliació de les dimensions del repte SomHackathon 2021 https://oficina.commonscloud.coop/s/dEbAbnobWALyN76
+* Ampliació de les dimensions del repte SomHackathon 2021 https://oficina.commonscloud.coop/s/r25R2A28EQLQdLF#pdfviewer
 
 * Recursos de CoopMaresme
     * Vídeo sobre el consum conscient: https://www.youtube.com/watch?v=LabqfYALIkA
