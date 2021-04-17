@@ -251,6 +251,13 @@ El **Jurat**, per otorgar els premis de la SomHackathon, valorarà el següent:
 * Per escollir llicències
     * Entendre això de les llicències lliures (material UOC) http://multimedia.uoc.edu/blogs/ilv/llicencies 
 
+* Si feu servir mapes en web o apps
+    * Open Street Map https://www.openstreetmap.org/
+    * API OSM https://wiki.openstreetmap.org/wiki/API
+    * Leaflet - llibreria javascript https://leafletjs.com/
+
+
+
 ***
 
 ## Contacte
